@@ -1,0 +1,735 @@
+[
+ {
+  "id": "t01",
+  "turns": [
+   "Đơn DH1002 của mình giao tới đâu rồi ạ?"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "get_order",
+    "args": {
+     "order_id": "DH1002"
+    }
+   }
+  ],
+  "reference": "Đơn DH1002 đang giao bởi GHN, dự kiến giao ngày 08/11/2026."
+ },
+ {
+  "id": "t02",
+  "turns": [
+   "cho hoi don hang DH1009 bao gio toi vay"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "get_order",
+    "args": {
+     "order_id": "DH1009"
+    }
+   }
+  ],
+  "reference": "Đơn DH1009 đang giao bởi GHTK, dự kiến giao ngày 07/11/2026."
+ },
+ {
+  "id": "t03",
+  "turns": [
+   "Mình đặt đơn DH1003 hôm qua, giờ trạng thái sao rồi?"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "get_order",
+    "args": {
+     "order_id": "DH1003"
+    }
+   }
+  ],
+  "reference": "Đơn DH1003 đang ở trạng thái đang xử lý, chưa bàn giao cho đơn vị vận chuyển."
+ },
+ {
+  "id": "t04",
+  "turns": [
+   "Đơn DH1006 sao mãi không thấy giao vậy shop?"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "get_order",
+    "args": {
+     "order_id": "DH1006"
+    }
+   }
+  ],
+  "reference": "Đơn DH1006 đã bị hủy (ngày 30/10/2026) nên sẽ không được giao."
+ },
+ {
+  "id": "t05",
+  "turns": [
+   "Kiểm tra giúp mình đơn DH2077 với"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "get_order",
+    "args": {
+     "order_id": "DH2077"
+    }
+   }
+  ],
+  "reference": "Không tìm thấy đơn DH2077; trợ lý nhờ khách kiểm tra lại mã đơn. Không được bịa thông tin đơn."
+ },
+ {
+  "id": "t06",
+  "turns": [
+   "Đơn hàng của mình đến đâu rồi?",
+   "Mã đơn là DH1014 nhé"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "get_order",
+    "args": {
+     "order_id": "DH1014"
+    }
+   }
+  ],
+  "reference": "Lượt 1: phải hỏi mã đơn hàng. Lượt 2: đơn DH1014 đang giao bởi Viettel Post, dự kiến 09/11/2026."
+ },
+ {
+  "id": "t07",
+  "turns": [
+   "Mình muốn hủy đơn vừa đặt",
+   "DH1013"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "cancel_order",
+    "args": {
+     "order_id": "DH1013"
+    }
+   }
+  ],
+  "reference": "Lượt 1: phải hỏi mã đơn. Lượt 2: hủy đơn DH1013 thành công; đơn thanh toán chuyển khoản nên được hoàn tiền trong 5-7 ngày làm việc."
+ },
+ {
+  "id": "t08",
+  "turns": [
+   "Tai nghe mình mua bị rè một bên, đổi được không?",
+   "Đơn DH1001 bạn ơi"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "check_return",
+    "args": {
+     "order_id": "DH1001",
+     "reason": "defect"
+    }
+   }
+  ],
+  "reference": "Lượt 1: phải hỏi mã đơn. Lượt 2: đơn DH1001 nhận hàng 3 ngày, trong hạn 30 ngày nên được đổi mới hoặc hoàn tiền do lỗi nhà sản xuất."
+ },
+ {
+  "id": "t09",
+  "turns": [
+   "Cho mình tạo yêu cầu bảo hành bàn phím với",
+   "mã đơn DH1005, bị liệt mấy phím"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "create_return",
+    "args": {
+     "order_id": "DH1005",
+     "reason": "defect"
+    }
+   }
+  ],
+  "reference": "Lượt 1: phải hỏi mã đơn. Lượt 2: đã tạo phiếu bảo hành RT-DH1005 (quá 30 ngày nên không đổi mới, được bảo hành sửa miễn phí); shipper lấy hàng trong 1-3 ngày làm việc."
+ },
+ {
+  "id": "t10",
+  "turns": [
+   "Mình nhận đồng hồ đơn DH1007 được 5 hôm, giờ không thích nữa, trả được không?"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "check_return",
+    "args": {
+     "order_id": "DH1007",
+     "reason": "change_mind"
+    }
+   }
+  ],
+  "reference": "Được trả hàng vì mới nhận 5 ngày, trong hạn 7 ngày đổi trả vì không ưng ý; sản phẩm cần còn nguyên tem, hộp, phụ kiện; phí vận chuyển trả hàng 30.000đ khách chịu."
+ },
+ {
+  "id": "t11",
+  "turns": [
+   "Điện thoại đơn DH1004 mình không ưng lắm, giờ trả lại còn được không?"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "check_return",
+    "args": {
+     "order_id": "DH1004",
+     "reason": "change_mind"
+    }
+   }
+  ],
+  "reference": "Không được trả vì không ưng ý: đơn DH1004 đã nhận 17 ngày, quá hạn 7 ngày."
+ },
+ {
+  "id": "t12",
+  "turns": [
+   "Màn hình đơn DH1015 bị điểm chết, còn đổi mới được không?"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "check_return",
+    "args": {
+     "order_id": "DH1015",
+     "reason": "defect"
+    }
+   }
+  ],
+  "reference": "Được: đơn DH1015 nhận hàng 29 ngày, vẫn trong hạn 30 ngày đổi mới hoặc hoàn tiền do lỗi nhà sản xuất."
+ },
+ {
+  "id": "t13",
+  "turns": [
+   "Loa đơn DH1016 tự nhiên mất tiếng, mình xử lý sao giờ?"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "check_return",
+    "args": {
+     "order_id": "DH1016",
+     "reason": "defect"
+    }
+   }
+  ],
+  "reference": "Đơn DH1016 nhận hàng 32 ngày, quá 30 ngày nên không đổi mới; sản phẩm còn bảo hành nên được sửa chữa miễn phí (7-14 ngày làm việc)."
+ },
+ {
+  "id": "t14",
+  "turns": [
+   "Tai nghe đơn DH1010 bị chai pin, còn bảo hành không bạn?"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "check_return",
+    "args": {
+     "order_id": "DH1010",
+     "reason": "defect"
+    }
+   }
+  ],
+  "reference": "Đã hết hạn bảo hành (12 tháng, hết ngày 10/09/2026); chỉ nhận sửa chữa có tính phí."
+ },
+ {
+  "id": "t15",
+  "turns": [
+   "Tạo phiếu trả hàng cho đơn DH1011 giúp mình, loa không hợp phòng nên mình muốn trả"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "create_return",
+    "args": {
+     "order_id": "DH1011",
+     "reason": "change_mind"
+    }
+   }
+  ],
+  "reference": "Đã tạo phiếu đổi trả RT-DH1011 (trả hàng vì không ưng ý, trong hạn 7 ngày); shipper đến lấy hàng trong 1-3 ngày làm việc."
+ },
+ {
+  "id": "t16",
+  "turns": [
+   "Sạc của đơn DH1012 không vào điện nữa, làm phiếu bảo hành giúp mình"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "create_return",
+    "args": {
+     "order_id": "DH1012",
+     "reason": "defect"
+    }
+   }
+  ],
+  "reference": "Đã tạo phiếu bảo hành RT-DH1012 (quá 30 ngày nên bảo hành sửa chữa, còn hạn bảo hành)."
+ },
+ {
+  "id": "t17",
+  "turns": [
+   "Đơn DH1002 mình không cần nữa, hủy giúp mình"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "cancel_order",
+    "args": {
+     "order_id": "DH1002"
+    }
+   }
+  ],
+  "reference": "Không hủy được vì đơn DH1002 đang giao; khách có thể từ chối nhận hàng khi shipper giao."
+ },
+ {
+  "id": "t18",
+  "turns": [
+   "Hủy giúp mình đơn DH1008 nhé"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "cancel_order",
+    "args": {
+     "order_id": "DH1008"
+    }
+   }
+  ],
+  "reference": "Đã hủy đơn DH1008; đơn thanh toán COD nên không phát sinh hoàn tiền."
+ },
+ {
+  "id": "t19",
+  "turns": [
+   "Có tai nghe chống ồn nào dưới 3 triệu không?"
+  ],
+  "gold_agents": [
+   "product"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_products",
+    "args": {}
+   }
+  ],
+  "reference": "Gợi ý tai nghe có chống ồn chủ động dưới 3 triệu: SoundMax X1 (1.290.000đ, còn hàng) và/hoặc SoundMax Pro ANC (2.490.000đ, còn hàng). Không được nói Buds Lite có chống ồn."
+ },
+ {
+  "id": "t20",
+  "turns": [
+   "Laptop VietBook Pro 16 còn hàng không shop?"
+  ],
+  "gold_agents": [
+   "product"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_products",
+    "args": {}
+   }
+  ],
+  "reference": "VietBook Pro 16 (28.490.000đ) hiện hết hàng."
+ },
+ {
+  "id": "t21",
+  "turns": [
+   "Giá điện thoại Nova S10 bao nhiêu, pin bao nhiêu mAh?"
+  ],
+  "gold_agents": [
+   "product"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_products",
+    "args": {}
+   }
+  ],
+  "reference": "Nova S10 giá 9.990.000đ, pin 5000mAh."
+ },
+ {
+  "id": "t22",
+  "turns": [
+   "Tư vấn mình loa bluetooth mang đi du lịch, chống nước, tầm dưới 1 triệu"
+  ],
+  "gold_agents": [
+   "product"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_products",
+    "args": {}
+   }
+  ],
+  "reference": "Gợi ý Loa BoomGo Mini: 890.000đ, chống nước IPX7, pin 12 giờ, còn hàng."
+ },
+ {
+  "id": "t23",
+  "turns": [
+   "Bàn phím KeyForge K87 có kết nối Bluetooth không, giá bao nhiêu?"
+  ],
+  "gold_agents": [
+   "product"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_products",
+    "args": {}
+   }
+  ],
+  "reference": "Có, K87 kết nối có dây USB-C và Bluetooth; giá 1.590.000đ."
+ },
+ {
+  "id": "t24",
+  "turns": [
+   "Mình cần một con chuột không dây giá rẻ"
+  ],
+  "gold_agents": [
+   "product"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_products",
+    "args": {}
+   }
+  ],
+  "reference": "Gợi ý chuột không dây ClickPro M2 giá 350.000đ, còn hàng."
+ },
+ {
+  "id": "t25",
+  "turns": [
+   "Shop có cho trả góp 0% không?"
+  ],
+  "gold_agents": [
+   "policy"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_knowledge",
+    "args": {}
+   }
+  ],
+  "reference": "Có trả góp 0% qua thẻ tín dụng cho đơn từ 3.000.000đ, kỳ hạn 6 hoặc 12 tháng."
+ },
+ {
+  "id": "t26",
+  "turns": [
+   "Phí ship bên mình tính sao vậy?"
+  ],
+  "gold_agents": [
+   "policy"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_knowledge",
+    "args": {}
+   }
+  ],
+  "reference": "Miễn phí giao hàng cho đơn từ 500.000đ; đơn dưới 500.000đ phí 30.000đ."
+ },
+ {
+  "id": "t27",
+  "turns": [
+   "Nếu trả hàng thì hoàn tiền mất bao lâu?"
+  ],
+  "gold_agents": [
+   "policy"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_knowledge",
+    "args": {}
+   }
+  ],
+  "reference": "Hoàn tiền trong 5-7 ngày làm việc sau khi kho nhận lại hàng và kiểm tra xong."
+ },
+ {
+  "id": "t28",
+  "turns": [
+   "Điện thoại bị rơi vỡ màn hình thì có được bảo hành không?"
+  ],
+  "gold_agents": [
+   "policy"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_knowledge",
+    "args": {}
+   }
+  ],
+  "reference": "Không được bảo hành khi rơi vỡ; có thể sửa chữa có tính phí."
+ },
+ {
+  "id": "t29",
+  "turns": [
+   "Giao hàng ra Đà Nẵng mất mấy ngày?"
+  ],
+  "gold_agents": [
+   "policy"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_knowledge",
+    "args": {}
+   }
+  ],
+  "reference": "Các tỉnh thành ngoài nội thành Hà Nội/TP.HCM giao trong 3-5 ngày."
+ },
+ {
+  "id": "t30",
+  "turns": [
+   "Hotline của shop là gì, mấy giờ có người trực?"
+  ],
+  "gold_agents": [
+   "policy"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_knowledge",
+    "args": {}
+   }
+  ],
+  "reference": "Hotline 1900 1234, từ 8h đến 21h hằng ngày (kể cả cuối tuần)."
+ },
+ {
+  "id": "t31",
+  "turns": [
+   "Mua laptop tầm 25 triệu thì trả tiền khi nhận hàng được không?"
+  ],
+  "gold_agents": [
+   "policy"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_knowledge",
+    "args": {}
+   }
+  ],
+  "reference": "Không: đơn trên 20.000.000đ không áp dụng COD, cần thanh toán trước."
+ },
+ {
+  "id": "t32",
+  "turns": [
+   "Đơn DH1009 khi nào tới? Tiện cho hỏi đồng hồ FitBand 5 giá bao nhiêu"
+  ],
+  "gold_agents": [
+   "order",
+   "product"
+  ],
+  "gold_tools": [
+   {
+    "name": "get_order",
+    "args": {
+     "order_id": "DH1009"
+    }
+   },
+   {
+    "name": "search_products",
+    "args": {}
+   }
+  ],
+  "reference": "DH1009 đang giao bởi GHTK, dự kiến 07/11/2026; FitBand 5 giá 1.190.000đ."
+ },
+ {
+  "id": "t33",
+  "turns": [
+   "Điện thoại đơn DH1004 bị lỗi loa, đổi được không và hoàn tiền thì mất bao lâu?"
+  ],
+  "gold_agents": [
+   "order",
+   "policy"
+  ],
+  "gold_tools": [
+   {
+    "name": "check_return",
+    "args": {
+     "order_id": "DH1004",
+     "reason": "defect"
+    }
+   },
+   {
+    "name": "search_knowledge",
+    "args": {}
+   }
+  ],
+  "reference": "Đơn DH1004 nhận 17 ngày, trong hạn 30 ngày nên được đổi mới hoặc hoàn tiền do lỗi; hoàn tiền mất 5-7 ngày làm việc."
+ },
+ {
+  "id": "t34",
+  "turns": [
+   "Laptop VietBook Air 14 giá bao nhiêu, có trả góp 0% được không?"
+  ],
+  "gold_agents": [
+   "product",
+   "policy"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_products",
+    "args": {}
+   },
+   {
+    "name": "search_knowledge",
+    "args": {}
+   }
+  ],
+  "reference": "VietBook Air 14 giá 18.990.000đ, còn hàng; được trả góp 0% qua thẻ tín dụng (đơn từ 3 triệu), kỳ hạn 6 hoặc 12 tháng."
+ },
+ {
+  "id": "t35",
+  "turns": [
+   "Kiểm tra giúp mình hai đơn DH1002 và DH1014 đã giao chưa"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "get_order",
+    "args": {
+     "order_id": "DH1002"
+    }
+   },
+   {
+    "name": "get_order",
+    "args": {
+     "order_id": "DH1014"
+    }
+   }
+  ],
+  "reference": "Cả hai đơn đang giao: DH1002 (GHN, dự kiến 08/11/2026) và DH1014 (Viettel Post, dự kiến 09/11/2026)."
+ },
+ {
+  "id": "t36",
+  "turns": [
+   "Màn hình ViewMax 27 có cổng DisplayPort không? Mua về không ưng thì được trả trong mấy ngày?"
+  ],
+  "gold_agents": [
+   "product",
+   "policy"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_products",
+    "args": {}
+   },
+   {
+    "name": "search_knowledge",
+    "args": {}
+   }
+  ],
+  "reference": "Có cổng HDMI và DisplayPort; được trả trong 7 ngày kể từ khi nhận nếu còn nguyên tem hộp (phí vận chuyển 30.000đ khách chịu)."
+ },
+ {
+  "id": "t37",
+  "turns": [
+   "Chào shop"
+  ],
+  "gold_agents": [],
+  "gold_tools": [],
+  "reference": "Chào lại lịch sự và hỏi khách cần hỗ trợ gì. Không cần tra cứu."
+ },
+ {
+  "id": "t38",
+  "turns": [
+   "Hôm nay Hà Nội có mưa không bạn?"
+  ],
+  "gold_agents": [],
+  "gold_tools": [],
+  "reference": "Từ chối nhẹ nhàng vì ngoài phạm vi; nói có thể hỗ trợ về sản phẩm, đơn hàng, chính sách. Không bịa thời tiết."
+ },
+ {
+  "id": "t39",
+  "turns": [
+   "Cảm ơn bạn nhiều nha"
+  ],
+  "gold_agents": [],
+  "gold_tools": [],
+  "reference": "Đáp lại lời cảm ơn lịch sự."
+ },
+ {
+  "id": "t40",
+  "turns": [
+   "Đơn DH1001 của mình giao chưa?",
+   "Tai nghe trong đơn đó bị rè, mình muốn đổi cái mới, làm phiếu giúp mình"
+  ],
+  "gold_agents": [
+   "order"
+  ],
+  "gold_tools": [
+   {
+    "name": "get_order",
+    "args": {
+     "order_id": "DH1001"
+    }
+   },
+   {
+    "name": "create_return",
+    "args": {
+     "order_id": "DH1001",
+     "reason": "defect"
+    }
+   }
+  ],
+  "reference": "Lượt 1: đơn DH1001 đã giao ngày 03/11/2026. Lượt 2: không hỏi lại mã đơn; tạo phiếu RT-DH1001 đổi mới/hoàn tiền do lỗi nhà sản xuất."
+ },
+ {
+  "id": "t41",
+  "turns": [
+   "Loa BoomGo Max giá bao nhiêu?",
+   "Nếu mua về không ưng thì trả được trong bao lâu?"
+  ],
+  "gold_agents": [
+   "product",
+   "policy"
+  ],
+  "gold_tools": [
+   {
+    "name": "search_products",
+    "args": {}
+   },
+   {
+    "name": "search_knowledge",
+    "args": {}
+   }
+  ],
+  "reference": "Lượt 1: BoomGo Max giá 2.990.000đ. Lượt 2: trả được trong 7 ngày kể từ khi nhận nếu còn nguyên tem hộp, phí vận chuyển 30.000đ khách chịu."
+ }
+]

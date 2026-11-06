@@ -1,0 +1,11 @@
+{
+  "title": "Attention Is All You Need",
+  "version": "1706.03762v7",
+  "url": "https://arxiv.org/html/1706.03762v7",
+  "resolved_url": "https://arxiv.org/html/1706.03762v7",
+  "fetched_at_utc": "2026-10-10T21:12:08.682779+00:00",
+  "html_sha256": "fe1288e9c6f8322156429ab44bf5ced203155f8ecc7ea9fe6cfd125872c72a3b",
+  "text_sha256": "269f60bca3f422162471983ddef37003484326761e4347ba62e1317eb86aa504",
+  "characters": 31283,
+  "parser": "requests + BeautifulSoup; article blocks; math alttext; no authors, notes, bibliography, navigation"
+}

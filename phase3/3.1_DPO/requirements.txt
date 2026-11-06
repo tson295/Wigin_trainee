@@ -1,0 +1,4 @@
+torch
+transformers==4.57.1
+matplotlib
+datasets>=3.0,<5

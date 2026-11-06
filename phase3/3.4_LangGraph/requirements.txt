@@ -1,0 +1,2 @@
+-r ../3.3_ReAct/requirements.txt
+langgraph>=1.0,<2

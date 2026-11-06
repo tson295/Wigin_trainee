@@ -1,0 +1,19 @@
+{
+  "run_at_utc": "2026-10-10T21:26:01.803971+00:00",
+  "provider": "Gemini",
+  "model": "gemini-3.1-flash-lite",
+  "api_url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "strategy": "recursive",
+  "search": "hnsw",
+  "question": "How many attention heads does the base Transformer use?",
+  "chunk_ids": [
+    10,
+    26,
+    3,
+    6,
+    29
+  ],
+  "answer": "The Transformer uses 8 parallel attention layers, or heads [Chunk 10].",
+  "document_sha256": "269f60bca3f422162471983ddef37003484326761e4347ba62e1317eb86aa504",
+  "live_api_tested": true
+}

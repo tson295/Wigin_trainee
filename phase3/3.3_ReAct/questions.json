@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Q01",
+    "question": "Tra cứu chiều cao tháp Eiffel sau khi lắp anten năm 2022, rồi tính nếu tăng thêm 25 m thì cao bao nhiêu mét?",
+    "expected": 355,
+    "max_tool_calls": 5
+  },
+  {
+    "id": "Q02",
+    "question": "Tra cứu chiều cao Everest theo công bố chung Nepal–Trung Quốc năm 2020. Gấp đôi chiều cao đó là bao nhiêu mét?",
+    "expected": 17697.72,
+    "max_tool_calls": 5
+  },
+  {
+    "id": "Q03",
+    "question": "Tra cứu tốc độ ánh sáng chính xác trong chân không theo m/s, rồi đổi sang km/s.",
+    "expected": 299792.458,
+    "max_tool_calls": 5
+  },
+  {
+    "id": "Q04",
+    "question": "Tra cứu năm Apollo 11 đưa người lên Mặt Trăng lần đầu. Kỷ niệm 50 năm sự kiện đó là năm nào?",
+    "expected": 2019,
+    "max_tool_calls": 5
+  },
+  {
+    "id": "Q05",
+    "question": "Tra cứu số hành tinh trong Hệ Mặt Trời theo phân loại IAU năm 2006. Nếu mỗi hành tinh có 3 mô hình và thêm 2 mô hình Mặt Trời, có tổng bao nhiêu mô hình?",
+    "expected": 26,
+    "max_tool_calls": 5
+  },
+  {
+    "id": "Q06",
+    "question": "Tra cứu một con bạch tuộc có mấy trái tim. Bảy con bạch tuộc có tổng bao nhiêu trái tim?",
+    "expected": 21,
+    "max_tool_calls": 5
+  },
+  {
+    "id": "Q07",
+    "question": "Tra cứu riêng năm phát hành đầu tiên của Python và Java. Java ra đời sau Python bao nhiêu năm?",
+    "expected": 4,
+    "max_tool_calls": 5
+  },
+  {
+    "id": "Q08",
+    "question": "Tra cứu riêng chiều cao núi Phú Sĩ và Kilimanjaro theo số mét nguyên thường được công bố. Kilimanjaro cao hơn Phú Sĩ bao nhiêu mét?",
+    "expected": 2119,
+    "max_tool_calls": 5
+  },
+  {
+    "id": "Q09",
+    "question": "Tra cứu năm Tim Berners-Lee đề xuất World Wide Web tại CERN. Lấy năm hiện tại theo UTC trừ năm đó (không xét ngày, tháng), được bao nhiêu năm?",
+    "expected": "year_minus_1989",
+    "max_tool_calls": 5
+  },
+  {
+    "id": "Q10",
+    "question": "Lấy thời gian UTC hiện tại từ tool, bỏ phần giây. Sau 90 phút, thời điểm đó là phút thứ bao nhiêu tính từ 00:00 của ngày tương ứng (0–1439)?",
+    "expected": "utc_minutes_plus_90",
+    "max_tool_calls": 5
+  }
+]

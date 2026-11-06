@@ -1,0 +1,2 @@
+-r ../3.3_ReAct/requirements.txt
+mcp==1.30.0

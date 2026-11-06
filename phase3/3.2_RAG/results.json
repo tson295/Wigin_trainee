@@ -1,0 +1,1688 @@
+{
+  "run_at_utc": "2026-10-11T06:04:53.847605+00:00",
+  "document": {
+    "title": "Attention Is All You Need",
+    "version": "1706.03762v7",
+    "url": "https://arxiv.org/html/1706.03762v7",
+    "resolved_url": "https://arxiv.org/html/1706.03762v7",
+    "fetched_at_utc": "2026-10-10T21:12:08.682779+00:00",
+    "html_sha256": "fe1288e9c6f8322156429ab44bf5ced203155f8ecc7ea9fe6cfd125872c72a3b",
+    "text_sha256": "269f60bca3f422162471983ddef37003484326761e4347ba62e1317eb86aa504",
+    "characters": 31283,
+    "parser": "requests + BeautifulSoup; article blocks; math alttext; no authors, notes, bibliography, navigation"
+  },
+  "model": "BAAI/bge-small-en-v1.5",
+  "model_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "dimension": 384,
+  "max_seq_length": 512,
+  "query_instruction": "Represent this sentence for searching relevant passages: ",
+  "top_k": 5,
+  "overlap": 0,
+  "question_count": 10,
+  "questions_sha256": "f26877ae33928cdaa7278675931fa612685da7d714fdc394829d720b394d5129",
+  "hnsw": {
+    "m": 8,
+    "ef_construction": 64,
+    "ef_search": 32,
+    "seed": 42
+  },
+  "recall_rule": "One top-5 chunk must fully contain at least one accepted evidence span (Hit@5/Success@5).",
+  "environment": {
+    "python": "3.14.7",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "libraries": {
+      "numpy": "2.5.3",
+      "sentence-transformers": "6.1.0",
+      "torch": "2.14.1",
+      "transformers": "5.18.0",
+      "requests": "2.32.5",
+      "beautifulsoup4": "4.14.3"
+    }
+  },
+  "configurations": [
+    {
+      "strategy": "fixed_256",
+      "search": "brute_force",
+      "chunk_count": 32,
+      "mean_chunk_tokens": 248.28125,
+      "max_chunk_tokens": 256,
+      "embedding_ms": 505.4945420124568,
+      "index_build_ms": 0.0,
+      "vector_bytes": 49152,
+      "graph_directed_edges": 0,
+      "hits": 7,
+      "recall_at_5": 0.7,
+      "mean_context_tokens": 1280.0,
+      "mean_distance_evaluations": 32.0,
+      "latency": {
+        "mean_ms": 0.003843805,
+        "p50_ms": 0.0036455000000000003,
+        "p95_ms": 0.004169049999999999,
+        "samples": 200
+      },
+      "questions": [
+        {
+          "id": "Q01",
+          "question": "How many identical layers make up the Transformer encoder?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            4
+          ],
+          "top5_ids": [
+            4,
+            10,
+            25,
+            14,
+            11
+          ],
+          "scores": [
+            0.7549793720245361,
+            0.7243247032165527,
+            0.706158459186554,
+            0.701020359992981,
+            0.6792973279953003
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q02",
+          "question": "Why is self-attention masked in the Transformer decoder?",
+          "hit": false,
+          "miss_reason": "evidence_split",
+          "eligible_chunk_ids": [],
+          "top5_ids": [
+            3,
+            5,
+            10,
+            11,
+            14
+          ],
+          "scores": [
+            0.7941815853118896,
+            0.7611806392669678,
+            0.7590747475624084,
+            0.7589674592018127,
+            0.7325913310050964
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q03",
+          "question": "What is the scaling divisor used before softmax in scaled dot-product attention?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            6
+          ],
+          "top5_ids": [
+            7,
+            6,
+            11,
+            8,
+            26
+          ],
+          "scores": [
+            0.8452906608581543,
+            0.7958731651306152,
+            0.761278510093689,
+            0.7607536315917969,
+            0.7388519048690796
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q04",
+          "question": "How many parallel attention heads are used in the base Transformer?",
+          "hit": false,
+          "miss_reason": "evidence_split",
+          "eligible_chunk_ids": [],
+          "top5_ids": [
+            10,
+            3,
+            8,
+            25,
+            2
+          ],
+          "scores": [
+            0.7994816899299622,
+            0.7324172258377075,
+            0.7145212888717651,
+            0.7014222741127014,
+            0.6914186477661133
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q05",
+          "question": "Which activation is placed between the two linear transformations in each feed-forward network?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            11
+          ],
+          "top5_ids": [
+            11,
+            2,
+            5,
+            15,
+            4
+          ],
+          "scores": [
+            0.6904399394989014,
+            0.6858679056167603,
+            0.6812155842781067,
+            0.67220538854599,
+            0.6693669557571411
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q06",
+          "question": "Which functions define the fixed positional encodings in the paper?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            13
+          ],
+          "top5_ids": [
+            13,
+            12,
+            11,
+            6,
+            26
+          ],
+          "scores": [
+            0.7380395531654358,
+            0.6824285984039307,
+            0.6799635887145996,
+            0.6780494451522827,
+            0.6689342260360718
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q07",
+          "question": "Approximately how many sentence pairs are in the English-German training dataset?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            17
+          ],
+          "top5_ids": [
+            18,
+            28,
+            27,
+            17,
+            0
+          ],
+          "scores": [
+            0.7710616588592529,
+            0.7558537721633911,
+            0.7068643569946289,
+            0.7019346356391907,
+            0.6899009346961975
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q08",
+          "question": "What GPU hardware was used to train the Transformer models?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            2,
+            18,
+            22
+          ],
+          "top5_ids": [
+            23,
+            22,
+            25,
+            4,
+            2
+          ],
+          "scores": [
+            0.6787261962890625,
+            0.665942907333374,
+            0.6601290702819824,
+            0.6583433151245117,
+            0.6578258872032166
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q09",
+          "question": "Which optimizer was used to train the Transformer?",
+          "hit": false,
+          "miss_reason": "retrieval_miss",
+          "eligible_chunk_ids": [
+            18
+          ],
+          "top5_ids": [
+            25,
+            29,
+            20,
+            2,
+            22
+          ],
+          "scores": [
+            0.6454706192016602,
+            0.6442857980728149,
+            0.6285945773124695,
+            0.6198930740356445,
+            0.6141663789749146
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q10",
+          "question": "How many learning-rate warmup steps were used?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            19
+          ],
+          "top5_ids": [
+            19,
+            18,
+            22,
+            17,
+            14
+          ],
+          "scores": [
+            0.7702969312667847,
+            0.6638786196708679,
+            0.631226658821106,
+            0.6192634701728821,
+            0.6004666090011597
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        }
+      ]
+    },
+    {
+      "strategy": "fixed_256",
+      "search": "hnsw",
+      "chunk_count": 32,
+      "mean_chunk_tokens": 248.28125,
+      "max_chunk_tokens": 256,
+      "embedding_ms": 505.4945420124568,
+      "index_build_ms": 3.306875005364418,
+      "vector_bytes": 49152,
+      "graph_directed_edges": 415,
+      "hits": 7,
+      "recall_at_5": 0.7,
+      "mean_context_tokens": 1280.0,
+      "mean_distance_evaluations": 32.0,
+      "latency": {
+        "mean_ms": 0.11568817999999999,
+        "p50_ms": 0.067604,
+        "p95_ms": 0.2700714499999999,
+        "samples": 200
+      },
+      "questions": [
+        {
+          "id": "Q01",
+          "question": "How many identical layers make up the Transformer encoder?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            4
+          ],
+          "top5_ids": [
+            4,
+            10,
+            25,
+            14,
+            11
+          ],
+          "scores": [
+            0.7549793720245361,
+            0.7243247032165527,
+            0.7061585187911987,
+            0.7010204195976257,
+            0.6792973279953003
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q02",
+          "question": "Why is self-attention masked in the Transformer decoder?",
+          "hit": false,
+          "miss_reason": "evidence_split",
+          "eligible_chunk_ids": [],
+          "top5_ids": [
+            3,
+            5,
+            10,
+            11,
+            14
+          ],
+          "scores": [
+            0.7941815853118896,
+            0.7611806392669678,
+            0.7590747475624084,
+            0.7589674592018127,
+            0.7325913310050964
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q03",
+          "question": "What is the scaling divisor used before softmax in scaled dot-product attention?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            6
+          ],
+          "top5_ids": [
+            7,
+            6,
+            11,
+            8,
+            26
+          ],
+          "scores": [
+            0.8452906608581543,
+            0.79587322473526,
+            0.7612784504890442,
+            0.7607537508010864,
+            0.7388519644737244
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q04",
+          "question": "How many parallel attention heads are used in the base Transformer?",
+          "hit": false,
+          "miss_reason": "evidence_split",
+          "eligible_chunk_ids": [],
+          "top5_ids": [
+            10,
+            3,
+            8,
+            25,
+            2
+          ],
+          "scores": [
+            0.7994817495346069,
+            0.7324172258377075,
+            0.7145212888717651,
+            0.7014222741127014,
+            0.6914186477661133
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q05",
+          "question": "Which activation is placed between the two linear transformations in each feed-forward network?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            11
+          ],
+          "top5_ids": [
+            11,
+            2,
+            5,
+            15,
+            4
+          ],
+          "scores": [
+            0.6904399394989014,
+            0.6858679056167603,
+            0.6812155842781067,
+            0.6722053289413452,
+            0.6693669557571411
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q06",
+          "question": "Which functions define the fixed positional encodings in the paper?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            13
+          ],
+          "top5_ids": [
+            13,
+            12,
+            11,
+            6,
+            26
+          ],
+          "scores": [
+            0.7380396127700806,
+            0.6824285984039307,
+            0.6799635887145996,
+            0.6780495047569275,
+            0.6689342856407166
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q07",
+          "question": "Approximately how many sentence pairs are in the English-German training dataset?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            17
+          ],
+          "top5_ids": [
+            18,
+            28,
+            27,
+            17,
+            0
+          ],
+          "scores": [
+            0.7710615992546082,
+            0.7558537721633911,
+            0.7068644762039185,
+            0.7019346356391907,
+            0.6899009346961975
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q08",
+          "question": "What GPU hardware was used to train the Transformer models?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            2,
+            18,
+            22
+          ],
+          "top5_ids": [
+            23,
+            22,
+            25,
+            4,
+            2
+          ],
+          "scores": [
+            0.678726315498352,
+            0.6659430265426636,
+            0.6601290702819824,
+            0.6583433151245117,
+            0.6578258872032166
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q09",
+          "question": "Which optimizer was used to train the Transformer?",
+          "hit": false,
+          "miss_reason": "retrieval_miss",
+          "eligible_chunk_ids": [
+            18
+          ],
+          "top5_ids": [
+            25,
+            29,
+            20,
+            2,
+            22
+          ],
+          "scores": [
+            0.6454706192016602,
+            0.6442857980728149,
+            0.6285945773124695,
+            0.6198930144309998,
+            0.6141664385795593
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        },
+        {
+          "id": "Q10",
+          "question": "How many learning-rate warmup steps were used?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            19
+          ],
+          "top5_ids": [
+            19,
+            18,
+            22,
+            17,
+            14
+          ],
+          "scores": [
+            0.7702969312667847,
+            0.6638786792755127,
+            0.631226658821106,
+            0.6192634105682373,
+            0.6004666686058044
+          ],
+          "context_tokens": 1280,
+          "distance_evaluations": 32
+        }
+      ]
+    },
+    {
+      "strategy": "fixed_512",
+      "search": "brute_force",
+      "chunk_count": 16,
+      "mean_chunk_tokens": 494.5,
+      "max_chunk_tokens": 512,
+      "embedding_ms": 562.2445829794742,
+      "index_build_ms": 0.0,
+      "vector_bytes": 24576,
+      "graph_directed_edges": 0,
+      "hits": 8,
+      "recall_at_5": 0.8,
+      "mean_context_tokens": 2560.0,
+      "mean_distance_evaluations": 16.0,
+      "latency": {
+        "mean_ms": 0.0033525900000000008,
+        "p50_ms": 0.003333,
+        "p95_ms": 0.003625,
+        "samples": 200
+      },
+      "questions": [
+        {
+          "id": "Q01",
+          "question": "How many identical layers make up the Transformer encoder?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            2
+          ],
+          "top5_ids": [
+            2,
+            7,
+            5,
+            14,
+            12
+          ],
+          "scores": [
+            0.7544031143188477,
+            0.7083072662353516,
+            0.7050341367721558,
+            0.6819563508033752,
+            0.6792469620704651
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q02",
+          "question": "Why is self-attention masked in the Transformer decoder?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            2
+          ],
+          "top5_ids": [
+            5,
+            2,
+            1,
+            7,
+            12
+          ],
+          "scores": [
+            0.7888549566268921,
+            0.7551181316375732,
+            0.7381311655044556,
+            0.733035683631897,
+            0.7149642109870911
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q03",
+          "question": "What is the scaling divisor used before softmax in scaled dot-product attention?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            3
+          ],
+          "top5_ids": [
+            3,
+            4,
+            5,
+            13,
+            7
+          ],
+          "scores": [
+            0.8228195905685425,
+            0.7749496102333069,
+            0.7355479001998901,
+            0.7269068956375122,
+            0.7221124768257141
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q04",
+          "question": "How many parallel attention heads are used in the base Transformer?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            4
+          ],
+          "top5_ids": [
+            5,
+            4,
+            1,
+            12,
+            2
+          ],
+          "scores": [
+            0.7531599402427673,
+            0.730636715888977,
+            0.7035999298095703,
+            0.6926758289337158,
+            0.6881297826766968
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q05",
+          "question": "Which activation is placed between the two linear transformations in each feed-forward network?",
+          "hit": false,
+          "miss_reason": "retrieval_miss",
+          "eligible_chunk_ids": [
+            5
+          ],
+          "top5_ids": [
+            2,
+            1,
+            6,
+            7,
+            0
+          ],
+          "scores": [
+            0.697516679763794,
+            0.673709511756897,
+            0.6731489896774292,
+            0.6511896848678589,
+            0.646582305431366
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q06",
+          "question": "Which functions define the fixed positional encodings in the paper?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            6
+          ],
+          "top5_ids": [
+            6,
+            13,
+            2,
+            14,
+            3
+          ],
+          "scores": [
+            0.7339479923248291,
+            0.6540780663490295,
+            0.6529244780540466,
+            0.6410152912139893,
+            0.6404576301574707
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q07",
+          "question": "Approximately how many sentence pairs are in the English-German training dataset?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            8
+          ],
+          "top5_ids": [
+            9,
+            14,
+            0,
+            8,
+            10
+          ],
+          "scores": [
+            0.7593681216239929,
+            0.7162327766418457,
+            0.6924116611480713,
+            0.6862044930458069,
+            0.6771860122680664
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q08",
+          "question": "What GPU hardware was used to train the Transformer models?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            1,
+            9
+          ],
+          "top5_ids": [
+            11,
+            2,
+            12,
+            1,
+            14
+          ],
+          "scores": [
+            0.6969213485717773,
+            0.6615956425666809,
+            0.6476746797561646,
+            0.6432580351829529,
+            0.6202582120895386
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q09",
+          "question": "Which optimizer was used to train the Transformer?",
+          "hit": false,
+          "miss_reason": "retrieval_miss",
+          "eligible_chunk_ids": [
+            9
+          ],
+          "top5_ids": [
+            12,
+            2,
+            14,
+            1,
+            10
+          ],
+          "scores": [
+            0.6445274353027344,
+            0.6305035948753357,
+            0.6273328065872192,
+            0.6112868189811707,
+            0.6027270555496216
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q10",
+          "question": "How many learning-rate warmup steps were used?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            9
+          ],
+          "top5_ids": [
+            9,
+            11,
+            8,
+            10,
+            7
+          ],
+          "scores": [
+            0.7323572039604187,
+            0.6178252696990967,
+            0.6028891801834106,
+            0.6022095084190369,
+            0.5953973531723022
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        }
+      ]
+    },
+    {
+      "strategy": "fixed_512",
+      "search": "hnsw",
+      "chunk_count": 16,
+      "mean_chunk_tokens": 494.5,
+      "max_chunk_tokens": 512,
+      "embedding_ms": 562.2445829794742,
+      "index_build_ms": 0.5784579552710056,
+      "vector_bytes": 24576,
+      "graph_directed_edges": 184,
+      "hits": 8,
+      "recall_at_5": 0.8,
+      "mean_context_tokens": 2560.0,
+      "mean_distance_evaluations": 16.0,
+      "latency": {
+        "mean_ms": 0.035923210000000004,
+        "p50_ms": 0.035417,
+        "p95_ms": 0.038222599999999995,
+        "samples": 200
+      },
+      "questions": [
+        {
+          "id": "Q01",
+          "question": "How many identical layers make up the Transformer encoder?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            2
+          ],
+          "top5_ids": [
+            2,
+            7,
+            5,
+            14,
+            12
+          ],
+          "scores": [
+            0.7544031143188477,
+            0.7083073854446411,
+            0.7050341367721558,
+            0.6819562911987305,
+            0.6792469024658203
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q02",
+          "question": "Why is self-attention masked in the Transformer decoder?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            2
+          ],
+          "top5_ids": [
+            5,
+            2,
+            1,
+            7,
+            12
+          ],
+          "scores": [
+            0.7888550758361816,
+            0.755118191242218,
+            0.7381311058998108,
+            0.7330358624458313,
+            0.7149642705917358
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q03",
+          "question": "What is the scaling divisor used before softmax in scaled dot-product attention?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            3
+          ],
+          "top5_ids": [
+            3,
+            4,
+            5,
+            13,
+            7
+          ],
+          "scores": [
+            0.822819709777832,
+            0.7749496698379517,
+            0.7355477809906006,
+            0.7269070148468018,
+            0.7221125364303589
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q04",
+          "question": "How many parallel attention heads are used in the base Transformer?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            4
+          ],
+          "top5_ids": [
+            5,
+            4,
+            1,
+            12,
+            2
+          ],
+          "scores": [
+            0.7531600594520569,
+            0.730636715888977,
+            0.7035999298095703,
+            0.6926757097244263,
+            0.6881298422813416
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q05",
+          "question": "Which activation is placed between the two linear transformations in each feed-forward network?",
+          "hit": false,
+          "miss_reason": "retrieval_miss",
+          "eligible_chunk_ids": [
+            5
+          ],
+          "top5_ids": [
+            2,
+            1,
+            6,
+            7,
+            0
+          ],
+          "scores": [
+            0.697516679763794,
+            0.6737093925476074,
+            0.6731488704681396,
+            0.6511895656585693,
+            0.6465823650360107
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q06",
+          "question": "Which functions define the fixed positional encodings in the paper?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            6
+          ],
+          "top5_ids": [
+            6,
+            13,
+            2,
+            14,
+            3
+          ],
+          "scores": [
+            0.7339479923248291,
+            0.6540780067443848,
+            0.6529244184494019,
+            0.6410152912139893,
+            0.6404575705528259
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q07",
+          "question": "Approximately how many sentence pairs are in the English-German training dataset?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            8
+          ],
+          "top5_ids": [
+            9,
+            14,
+            0,
+            8,
+            10
+          ],
+          "scores": [
+            0.7593681216239929,
+            0.7162326574325562,
+            0.6924117803573608,
+            0.6862045526504517,
+            0.6771860122680664
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q08",
+          "question": "What GPU hardware was used to train the Transformer models?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            1,
+            9
+          ],
+          "top5_ids": [
+            11,
+            2,
+            12,
+            1,
+            14
+          ],
+          "scores": [
+            0.6969213485717773,
+            0.6615957617759705,
+            0.6476746797561646,
+            0.6432580351829529,
+            0.6202581524848938
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q09",
+          "question": "Which optimizer was used to train the Transformer?",
+          "hit": false,
+          "miss_reason": "retrieval_miss",
+          "eligible_chunk_ids": [
+            9
+          ],
+          "top5_ids": [
+            12,
+            2,
+            14,
+            1,
+            10
+          ],
+          "scores": [
+            0.6445274949073792,
+            0.6305035352706909,
+            0.6273327469825745,
+            0.6112868189811707,
+            0.6027270555496216
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        },
+        {
+          "id": "Q10",
+          "question": "How many learning-rate warmup steps were used?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            9
+          ],
+          "top5_ids": [
+            9,
+            11,
+            8,
+            10,
+            7
+          ],
+          "scores": [
+            0.7323572039604187,
+            0.6178251504898071,
+            0.6028891205787659,
+            0.6022095084190369,
+            0.5953973531723022
+          ],
+          "context_tokens": 2560,
+          "distance_evaluations": 16
+        }
+      ]
+    },
+    {
+      "strategy": "recursive",
+      "search": "brute_force",
+      "chunk_count": 31,
+      "mean_chunk_tokens": 256.19354838709677,
+      "max_chunk_tokens": 300,
+      "embedding_ms": 602.8801659704186,
+      "index_build_ms": 0.0,
+      "vector_bytes": 47616,
+      "graph_directed_edges": 0,
+      "hits": 9,
+      "recall_at_5": 0.9,
+      "mean_context_tokens": 1269.4,
+      "mean_distance_evaluations": 31.0,
+      "latency": {
+        "mean_ms": 0.00422233,
+        "p50_ms": 0.00375,
+        "p95_ms": 0.0042101,
+        "samples": 200
+      },
+      "questions": [
+        {
+          "id": "Q01",
+          "question": "How many identical layers make up the Transformer encoder?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            5
+          ],
+          "top5_ids": [
+            5,
+            12,
+            4,
+            6,
+            2
+          ],
+          "scores": [
+            0.7564079761505127,
+            0.7465659379959106,
+            0.7104530334472656,
+            0.7039713263511658,
+            0.7000124454498291
+          ],
+          "context_tokens": 1056,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q02",
+          "question": "Why is self-attention masked in the Transformer decoder?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            6
+          ],
+          "top5_ids": [
+            11,
+            3,
+            6,
+            29,
+            12
+          ],
+          "scores": [
+            0.8031737208366394,
+            0.7833403944969177,
+            0.7705968618392944,
+            0.7257977724075317,
+            0.7238208055496216
+          ],
+          "context_tokens": 1180,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q03",
+          "question": "What is the scaling divisor used before softmax in scaled dot-product attention?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            7
+          ],
+          "top5_ids": [
+            8,
+            7,
+            6,
+            11,
+            10
+          ],
+          "scores": [
+            0.839336097240448,
+            0.8263863325119019,
+            0.7438721656799316,
+            0.7432199716567993,
+            0.727668285369873
+          ],
+          "context_tokens": 1327,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q04",
+          "question": "How many parallel attention heads are used in the base Transformer?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            10
+          ],
+          "top5_ids": [
+            10,
+            6,
+            2,
+            26,
+            3
+          ],
+          "scores": [
+            0.7721355557441711,
+            0.705135703086853,
+            0.7047013640403748,
+            0.6971873044967651,
+            0.6957403421401978
+          ],
+          "context_tokens": 1233,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q05",
+          "question": "Which activation is placed between the two linear transformations in each feed-forward network?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            2,
+            4,
+            15,
+            13
+          ],
+          "scores": [
+            0.7182904481887817,
+            0.6723213791847229,
+            0.6699429750442505,
+            0.6697061061859131,
+            0.6688476800918579
+          ],
+          "context_tokens": 1214,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q06",
+          "question": "Which functions define the fixed positional encodings in the paper?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            13
+          ],
+          "top5_ids": [
+            14,
+            13,
+            6,
+            1,
+            4
+          ],
+          "scores": [
+            0.7139508724212646,
+            0.7095676064491272,
+            0.6906253099441528,
+            0.6667877435684204,
+            0.664065957069397
+          ],
+          "context_tokens": 1282,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q07",
+          "question": "Approximately how many sentence pairs are in the English-German training dataset?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            19
+          ],
+          "top5_ids": [
+            19,
+            28,
+            0,
+            27,
+            18
+          ],
+          "scores": [
+            0.8128073215484619,
+            0.7582894563674927,
+            0.6974579095840454,
+            0.6830583810806274,
+            0.6709813475608826
+          ],
+          "context_tokens": 1431,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q08",
+          "question": "What GPU hardware was used to train the Transformer models?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            2,
+            19,
+            22
+          ],
+          "top5_ids": [
+            2,
+            21,
+            22,
+            23,
+            4
+          ],
+          "scores": [
+            0.7427724599838257,
+            0.6736070513725281,
+            0.6712543368339539,
+            0.667660653591156,
+            0.6445577144622803
+          ],
+          "context_tokens": 1269,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q09",
+          "question": "Which optimizer was used to train the Transformer?",
+          "hit": false,
+          "miss_reason": "retrieval_miss",
+          "eligible_chunk_ids": [
+            19
+          ],
+          "top5_ids": [
+            2,
+            21,
+            29,
+            26,
+            4
+          ],
+          "scores": [
+            0.664341926574707,
+            0.648266613483429,
+            0.6355957984924316,
+            0.6271031498908997,
+            0.6205394268035889
+          ],
+          "context_tokens": 1308,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q10",
+          "question": "How many learning-rate warmup steps were used?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            20
+          ],
+          "top5_ids": [
+            20,
+            19,
+            22,
+            23,
+            18
+          ],
+          "scores": [
+            0.7324205040931702,
+            0.6814525723457336,
+            0.6049004793167114,
+            0.5994176268577576,
+            0.597196102142334
+          ],
+          "context_tokens": 1394,
+          "distance_evaluations": 31
+        }
+      ]
+    },
+    {
+      "strategy": "recursive",
+      "search": "hnsw",
+      "chunk_count": 31,
+      "mean_chunk_tokens": 256.19354838709677,
+      "max_chunk_tokens": 300,
+      "embedding_ms": 602.8801659704186,
+      "index_build_ms": 2.4357920046895742,
+      "vector_bytes": 47616,
+      "graph_directed_edges": 408,
+      "hits": 9,
+      "recall_at_5": 0.9,
+      "mean_context_tokens": 1269.4,
+      "mean_distance_evaluations": 31.0,
+      "latency": {
+        "mean_ms": 0.06075591,
+        "p50_ms": 0.060542,
+        "p95_ms": 0.06288125,
+        "samples": 200
+      },
+      "questions": [
+        {
+          "id": "Q01",
+          "question": "How many identical layers make up the Transformer encoder?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            5
+          ],
+          "top5_ids": [
+            5,
+            12,
+            4,
+            6,
+            2
+          ],
+          "scores": [
+            0.7564080953598022,
+            0.7465658187866211,
+            0.7104529142379761,
+            0.703971266746521,
+            0.7000124454498291
+          ],
+          "context_tokens": 1056,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q02",
+          "question": "Why is self-attention masked in the Transformer decoder?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            6
+          ],
+          "top5_ids": [
+            11,
+            3,
+            6,
+            29,
+            12
+          ],
+          "scores": [
+            0.8031737208366394,
+            0.7833403944969177,
+            0.7705968022346497,
+            0.7257976531982422,
+            0.7238209247589111
+          ],
+          "context_tokens": 1180,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q03",
+          "question": "What is the scaling divisor used before softmax in scaled dot-product attention?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            7
+          ],
+          "top5_ids": [
+            8,
+            7,
+            6,
+            11,
+            10
+          ],
+          "scores": [
+            0.8393360376358032,
+            0.8263862729072571,
+            0.7438720464706421,
+            0.743219792842865,
+            0.727668285369873
+          ],
+          "context_tokens": 1327,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q04",
+          "question": "How many parallel attention heads are used in the base Transformer?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            10
+          ],
+          "top5_ids": [
+            10,
+            6,
+            2,
+            26,
+            3
+          ],
+          "scores": [
+            0.7721356153488159,
+            0.705135703086853,
+            0.7047014832496643,
+            0.6971873044967651,
+            0.6957405209541321
+          ],
+          "context_tokens": 1233,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q05",
+          "question": "Which activation is placed between the two linear transformations in each feed-forward network?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            2,
+            4,
+            15,
+            13
+          ],
+          "scores": [
+            0.7182904481887817,
+            0.6723213195800781,
+            0.6699429750442505,
+            0.6697061657905579,
+            0.6688477993011475
+          ],
+          "context_tokens": 1214,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q06",
+          "question": "Which functions define the fixed positional encodings in the paper?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            13
+          ],
+          "top5_ids": [
+            14,
+            13,
+            6,
+            1,
+            4
+          ],
+          "scores": [
+            0.7139509916305542,
+            0.7095675468444824,
+            0.6906252503395081,
+            0.6667878031730652,
+            0.6640660166740417
+          ],
+          "context_tokens": 1282,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q07",
+          "question": "Approximately how many sentence pairs are in the English-German training dataset?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            19
+          ],
+          "top5_ids": [
+            19,
+            28,
+            0,
+            27,
+            18
+          ],
+          "scores": [
+            0.8128075003623962,
+            0.7582893967628479,
+            0.6974579095840454,
+            0.6830583810806274,
+            0.6709814667701721
+          ],
+          "context_tokens": 1431,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q08",
+          "question": "What GPU hardware was used to train the Transformer models?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            2,
+            19,
+            22
+          ],
+          "top5_ids": [
+            2,
+            21,
+            22,
+            23,
+            4
+          ],
+          "scores": [
+            0.7427725791931152,
+            0.6736070513725281,
+            0.6712543368339539,
+            0.667660653591156,
+            0.6445577144622803
+          ],
+          "context_tokens": 1269,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q09",
+          "question": "Which optimizer was used to train the Transformer?",
+          "hit": false,
+          "miss_reason": "retrieval_miss",
+          "eligible_chunk_ids": [
+            19
+          ],
+          "top5_ids": [
+            2,
+            21,
+            29,
+            26,
+            4
+          ],
+          "scores": [
+            0.6643419861793518,
+            0.6482666730880737,
+            0.6355957984924316,
+            0.6271032094955444,
+            0.6205394864082336
+          ],
+          "context_tokens": 1308,
+          "distance_evaluations": 31
+        },
+        {
+          "id": "Q10",
+          "question": "How many learning-rate warmup steps were used?",
+          "hit": true,
+          "miss_reason": null,
+          "eligible_chunk_ids": [
+            20
+          ],
+          "top5_ids": [
+            20,
+            19,
+            22,
+            23,
+            18
+          ],
+          "scores": [
+            0.7324205636978149,
+            0.6814526319503784,
+            0.6049004793167114,
+            0.599417507648468,
+            0.5971959829330444
+          ],
+          "context_tokens": 1394,
+          "distance_evaluations": 31
+        }
+      ]
+    }
+  ],
+  "generation": {
+    "live_api_tested": false,
+    "note": "Retrieval evaluation does not call an LLM."
+  }
+}
